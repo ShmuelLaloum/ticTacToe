@@ -1,4 +1,4 @@
-import type { Board, PlayerSymbol, CellValue } from "./types.ts";
+import type { Board, PlayerSymbol, CellValue } from "../types";
 
 const WINNING_COMBINATIONS: number[][] = [
   [0, 1, 2],
@@ -31,13 +31,4 @@ export function checkWinner(board: Board): { winner: PlayerSymbol | null; line: 
 
 export function isDraw(board: Board): boolean {
   return board.every((cell: CellValue) => cell !== null);
-}
-
-export function generateRoomCode(): string {
-  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-  let code = "";
-  for (let i = 0; i < 5; i++) {
-    code += chars[Math.floor(Math.random() * chars.length)];
-  }
-  return code;
 }

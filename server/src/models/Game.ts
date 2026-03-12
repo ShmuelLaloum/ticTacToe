@@ -1,5 +1,5 @@
 import mongoose, { Schema, Document } from "mongoose";
-import type { Board, PlayerSymbol, GameStatus, Player } from "../types.ts";
+import type { Board, PlayerSymbol, GameStatus, Player } from "../types";
 
 export interface IGameDocument extends Document {
   roomCode: string;
